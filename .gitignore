@@ -1,0 +1,7 @@
+.env
+data/
+__pycache__/
+*.pyc
+.venv/
+dashboard/node_modules/
+evidence-log.jsonl

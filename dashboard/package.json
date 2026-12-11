@@ -1,0 +1,23 @@
+{
+  "name": "delphi-mission-control",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Live dashboard for the Delphi evidence agent, built on the official @gensyn-ai/gensyn-delphi-sdk",
+  "author": "Robinson M (https://github.com/Rokit12)",
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "conformance": "tsx src/conformance.ts",
+    "test": "node --import tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@gensyn-ai/gensyn-delphi-sdk": "^2.6.2",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
